@@ -76,7 +76,7 @@ h2 .accent{color:var(--accent)}
 .proj h3{font-size:1.7rem;letter-spacing:-.03em;margin:8px 0 6px;line-height:1.15}
 .proj p{color:#3d3833;max-width:560px;font-size:.98rem}
 .proj .role{display:inline-block;margin-top:12px;font-size:.78rem;font-weight:800;letter-spacing:.06em;background:rgba(22,22,22,.08);border-radius:999px;padding:4px 12px}
-.p1 .art,.p2 .art,.p3 .art{background:#ffffff}
+.p1 .art,.p2 .art,.p3 .art,.p4 .art{background:#ffffff}
 /* Services */
 .services{display:grid;grid-template-columns:repeat(2,1fr);gap:22px}
 .card{background:var(--surface);border:1px solid var(--border);border-radius:28px;padding:38px;transition:transform .25s,box-shadow .25s}
@@ -175,7 +175,7 @@ footer .links{display:flex;flex-direction:row;flex-wrap:wrap;gap:28px;align-item
 <section id="projects"><div class="wrap">
   <div class="sec-head reveal">
     <div><p class="eyebrow">Selected work</p><h2>Projects I have <span class="accent">built</span></h2></div>
-    <p>Three apps with public code, from an IoT energy dashboard to event and news apps. Each card shows what the project does.</p>
+    <p>Three apps with public code, from an IoT energy dashboard to a live face-recognition attendance system. Each card shows what the project does.</p>
     <a class="text-link" href="https://github.com/meerhammad75-prog" target="_blank" rel="noopener">See all on GitHub →</a>
   </div>
   <div class="bento">
@@ -191,6 +191,10 @@ footer .links{display:flex;flex-direction:row;flex-wrap:wrap;gap:28px;align-item
       <div class="art contain"><img src="newzler.jpg" alt="Newzler news app screen"></div>
       <div class="info"><p class="cat">Flutter · REST APIs · Provider</p><h3>Newzler — News Application</h3>
       <p>Loads category-filtered articles from REST APIs, with Provider for state management and unit tests for its core logic.</p></div></a>
+        <a class="proj p4 wide reveal" href="https://face-attendance-hm-aa30.vercel.app" target="_blank" rel="noopener">
+      <div class="art contain"><img src="face-attendance.jpg" alt="Face Recognition Attendance system"></div>
+      <div class="info"><p class="cat">Python · OpenCV · Flask · Firebase · Docker</p><h3>Face Recognition Attendance System</h3>
+      <p>A live production system: register students and mark attendance by face, with duplicate-face blocking, admin protection, CSV export and Pakistan-time records. Frontend on Vercel, Dockerised Flask/OpenCV API on Railway, data in Firestore. Code: github.com/meerhammad75-prog/face-recognition-attendance</p></div></a>
   </div>
 </div></section>
 
