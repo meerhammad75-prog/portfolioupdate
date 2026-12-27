@@ -46,7 +46,7 @@ h1 .accent{color:var(--accent)}
 .hero-photo img{width:100%;aspect-ratio:4/5;object-fit:cover;object-position:top center;border-radius:32px;display:block;box-shadow:0 34px 80px -34px rgba(22,22,22,.45)}
 .hero-photo .chip{position:absolute;left:20px;bottom:20px;background:rgba(255,253,249,.94);border:1px solid var(--border);border-radius:999px;padding:9px 18px;font-weight:800;font-size:.86rem;display:flex;align-items:center;gap:9px}
 .chip .dot{width:9px;height:9px;border-radius:50%;background:#2f6b4f}
-.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:70px}
+.stats{display:grid;grid-template-columns:repeat(5,1fr);gap:18px;margin-top:70px}
 .stat{background:#31424f;border:1px solid var(--border);color:#fffdf9;border-radius:var(--radius);padding:28px 24px}
 .stat b{font-size:2.1rem;letter-spacing:-.04em;display:block;line-height:1}
 .stat span{color:rgba(255,253,249,.68);font-size:.92rem;display:block;margin-top:8px}
@@ -137,7 +137,7 @@ footer .links{display:flex;flex-direction:row;flex-wrap:wrap;gap:28px;align-item
   <a class="logo" href="#top"><i aria-hidden="true">HM</i>Hammad Mir</a>
   <div class="links">
     <a href="#about">About</a><a href="#services">Skills</a><a href="#projects">Projects</a><a href="#faq">FAQ</a>
-    <a href="https://mail.google.com/mail/?view=cm&to=meerhammad72@gmail.com" target="_blank" rel="noopener" class="nav-cta">Hire me</a>
+    <a href="mailto:meerhammad72@gmail.com" target="_blank" rel="noopener" class="nav-cta">Hire me</a>
   </div>
 </div></div></nav>
 <main id="main">
@@ -146,7 +146,7 @@ footer .links{display:flex;flex-direction:row;flex-wrap:wrap;gap:28px;align-item
     <div>
       <p class="eyebrow">Flutter · Python · Firebase</p>
       <h1> <span class="accent">Hi, I am Hammad Mir, a software developer from Rawalpindi</span>.</h1>
-      <p class="lead">Software Engineering graduate from NUML (2026), based in Rawalpindi. I build mobile apps, websites and backend systems. Open to entry-level roles on-site, hybrid or remote.</p>
+      <p class="lead">Software Engineering graduate from NUML, building mobile apps, websites, and backend systems.</p>
       <div class="cta">
         <a class="btn dark" href="#projects">View my projects</a>
         <a class="btn light" href="https://github.com/meerhammad75-prog" target="_blank" rel="noopener">GitHub</a>
@@ -160,7 +160,7 @@ footer .links{display:flex;flex-direction:row;flex-wrap:wrap;gap:28px;align-item
     <div class="stat reveal"><b>3.69</b><span>CGPA out of 4.00, NUML</span></div>
     <div class="stat reveal"><b>100+</b><span>UI and functional bugs resolved during internship</span></div>
     <div class="stat reveal"><b>4+</b><span>Projects with public code</span></div>
-    <div class="stat reveal"><b>2026</b><span>BS Software Engineering</span></div>
+    <div class="stat reveal"><b>2026</b><span>BS Software Engineering</span></div><div class="stat reveal"><b>78% → 87%</b><span>Average student pass rate improvement from tutoring</span></div>
   </div>
 </div></header>
 
@@ -178,10 +178,10 @@ footer .links{display:flex;flex-direction:row;flex-wrap:wrap;gap:28px;align-item
     <a class="text-link" href="https://github.com/meerhammad75-prog" target="_blank" rel="noopener">See all on GitHub →</a>
   </div>
   <div class="bento">
-    <a class="proj p1 reveal" href="https://github.com/meerhammad75-prog/voltify-smart-energy-management" target="_blank" rel="noopener">
-      <div class="art contain"><img src="voltify.jpg" alt="Voltify app onboarding screen"></div>
-      <div class="info"><p class="cat">IoT · Flutter · Firebase</p><h3>Voltify — Smart Energy Management</h3>
-      <p>Final-year project. An ESP32 energy monitor streams live consumption data through Firebase to a Flutter app with real-time dashboards.</p></div></a>
+    <article class="proj p4 wide reveal">
+      <div class="art contain"><img src="face-attendance.jpg" alt="Face Recognition Attendance system"></div>
+      <div class="info"><p class="cat">Python · OpenCV · Flask · Firebase · Docker</p><h3>Face Recognition Attendance System</h3>
+      <p>A live production system: register students and mark attendance by face, with duplicate-face blocking, admin protection, CSV export and Pakistan-time records. Frontend on Vercel, Dockerised Flask/OpenCV API on Railway, data in Firestore.</p><p style="margin-top:14px"><a href="https://face-attendance-hm-aa30.vercel.app" target="_blank" rel="noopener" style="font-weight:800;border-bottom:2px solid #8a5a3b">Live site →</a> <a href="https://github.com/meerhammad75-prog/face-recognition-attendance" target="_blank" rel="noopener" style="font-weight:800;border-bottom:2px solid #8a5a3b;margin-left:16px">GitHub →</a></p></div></article>
     <a class="proj p2 reveal" href="https://github.com/meerhammad75-prog/eventhub-user-app" target="_blank" rel="noopener">
       <div class="art contain"><img src="eventhub.jpg" alt="EventHub event app screen"></div>
       <div class="info"><p class="cat">Flutter · Firebase · Provider</p><h3>EventHub</h3>
@@ -190,10 +190,10 @@ footer .links{display:flex;flex-direction:row;flex-wrap:wrap;gap:28px;align-item
       <div class="art contain"><img src="newzler.jpg" alt="Newzler news app screen"></div>
       <div class="info"><p class="cat">Flutter · REST APIs · Provider</p><h3>Newzler — News Application</h3>
       <p>Loads category-filtered articles from REST APIs, with Provider for state management and unit tests for its core logic.</p></div></a>
-        <a class="proj p4 wide reveal" href="https://face-attendance-hm-aa30.vercel.app" target="_blank" rel="noopener">
-      <div class="art contain"><img src="face-attendance.jpg" alt="Face Recognition Attendance system"></div>
-      <div class="info"><p class="cat">Python · OpenCV · Flask · Firebase · Docker</p><h3>Face Recognition Attendance System</h3>
-      <p>A live production system: register students and mark attendance by face, with duplicate-face blocking, admin protection, CSV export and Pakistan-time records. Frontend on Vercel, Dockerised Flask/OpenCV API on Railway, data in Firestore. Code: github.com/meerhammad75-prog/face-recognition-attendance</p></div></a>
+        <a class="proj p1 reveal" href="https://github.com/meerhammad75-prog/voltify-smart-energy-management" target="_blank" rel="noopener">
+      <div class="art contain"><img src="voltify.jpg" alt="Voltify app onboarding screen"></div>
+      <div class="info"><p class="cat">IoT · Flutter · Firebase</p><h3>Voltify — Smart Energy Management</h3>
+      <p>Final-year project. An ESP32 energy monitor streams live consumption data through Firebase to a Flutter app with real-time dashboards.</p></div></a>
   </div>
 </div></section>
 
@@ -205,9 +205,9 @@ footer .links{display:flex;flex-direction:row;flex-wrap:wrap;gap:28px;align-item
     <article class="card reveal"><p class="num">01.</p><div class="icon"><img src="skill-flutter.svg" alt="Flutter logo"></div>
       <h3>Flutter app development</h3><p>Cross-platform mobile apps in Flutter and Dart with responsive UI, Bloc or Provider state management, and a clear separation of concerns.</p></article>
     <article class="card reveal"><p class="num">02.</p><div class="icon"><img src="skill-firebase.svg" alt="Firebase logo"></div>
-      <h3>Firebase &amp; REST APIs</h3><p>Authentication, Firestore and Realtime Database, plus REST API integration for live data, as used in Voltify and Newzler, and Firestore-backed AI services.</p></article>
+      <h3>Firebase &amp; REST APIs</h3><p>Authentication, Firestore and Realtime Database, plus REST API integration for live data, for live data and backend services.</p></article>
     <article class="card reveal"><p class="num">03.</p><div class="icon"><img src="skill-qa.svg" alt="QA testing shield icon"></div>
-      <h3>QA, testing &amp; bug fixing</h3><p>Resolved 100+ UI/UX and functional bugs during a Flutter internship at Skypulse Solutions, with unit tests and manual QA.</p></article>
+      <h3>QA, testing &amp; bug fixing</h3><p>Unit testing, manual QA, bug tracking and fixing UI/UX and functional issues.</p></article>
     <article class="card reveal"><p class="num">04.</p><div class="icon"><img src="skill-agile.svg" alt="Agile teamwork icon"></div>
       <h3>Agile teamwork</h3><p>Scrum standups, code reviews and GitHub Actions CI/CD, plus clear communication from tutoring Maths and Computer Science.</p></article>
   </div>
@@ -218,12 +218,12 @@ footer .links{display:flex;flex-direction:row;flex-wrap:wrap;gap:28px;align-item
     <img class="reveal" src="hammad-mir.jpeg" alt="Portrait of Hammad Mir">
     <div class="reveal">
       <p class="eyebrow">About me</p>
-      <h2>Building useful <span class="accent">software</span></h2>
+      <h2>Who I <span class="accent">am</span>.</h2>
       <p class="body">I’m Hammad Mir, a software developer from Rawalpindi. I interned at Skypulse Solutions (Apr–Jul 2026), graduated in Software Engineering from NUML with a 3.69 CGPA, and tutor Maths and Computer Science. Open to entry-level software development roles.</p>
       <ul class="checks">
         <li>Flutter, Dart &amp; Firebase</li>
         <li>Agile / Scrum &amp; CI/CD</li>
-        <li>Fluent English, clear communication</li>
+        <li>Clear communication with international teams.</li>
       </ul>
       <a class="btn dark" href="https://www.linkedin.com/in/hammad-mir-6998b4394/" target="_blank" rel="noopener">Connect on LinkedIn</a>
     </div>
@@ -252,7 +252,7 @@ footer .links{display:flex;flex-direction:row;flex-wrap:wrap;gap:28px;align-item
   <div class="faq reveal">
     <details><summary>What roles are you looking for?</summary><p>Entry-level software development roles. I’m also open to QA, IT support and other graduate roles.</p></details>
     <details><summary>Where can you work?</summary><p>On-site in Rawalpindi or Islamabad, hybrid, or remote. I’m based in Rawalpindi, Pakistan.</p></details>
-    <details><summary>What is your strongest project?</summary><p>Voltify, my final-year project: an ESP32 energy monitor streaming live data through Firebase to a Flutter app with real-time dashboards.</p></details>
+    <details><summary>What is your strongest project?</summary><p>Voltify, my final-year project. Details are in the Projects section.</p></details>
     <details><summary>How can I contact you?</summary><p>Email meerhammad72@gmail.com or connect on LinkedIn. Links are at the top and bottom of this page.</p></details>
   </div>
 </div></section>
@@ -263,7 +263,7 @@ footer .links{display:flex;flex-direction:row;flex-wrap:wrap;gap:28px;align-item
     <h2>Let’s work together</h2>
     <p>Open to entry-level software development roles, on-site in Rawalpindi or Islamabad, hybrid, or remote.</p>
     <div class="cta">
-      <a class="btn cream" href="https://mail.google.com/mail/?view=cm&to=meerhammad72@gmail.com" target="_blank" rel="noopener">Email me</a>
+      <a class="btn cream" href="mailto:meerhammad72@gmail.com" target="_blank" rel="noopener">Email me</a>
       <a class="btn outline" href="https://www.linkedin.com/in/hammad-mir-6998b4394/" target="_blank" rel="noopener">LinkedIn</a>
     </div>
   </div>
